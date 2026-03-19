@@ -2,19 +2,36 @@
   "name": "dara",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": "20.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "update:readme-models": "node scripts/update-readme-models.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "@turbodocx/html-to-docx": "^1.20.1",
+    "better-sqlite3": "^12.8.0",
+    "nanoid": "^5.1.7",
     "next": "16.2.0",
+    "playwright": "^1.58.2",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0",
+    "rehype-stringify": "^10.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
+    "unified": "^11.0.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
